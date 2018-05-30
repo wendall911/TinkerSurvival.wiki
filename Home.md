@@ -1,5 +1,3 @@
-# Tinkers' Survival Overview
-
 ![Tinker Survival Logo](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/resources/assets/tinkersurvival/textures/gui/logo.png)
 
 ## Surviving Your First Night
