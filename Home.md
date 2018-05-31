@@ -8,6 +8,7 @@ It is important to remember:
 
 + Vanilla and vanilla-like tools and weapons don't work. All tool progression
   is based around Tinkers' Construct tools and weapons.
++ The only way to make wood planks is with a saw.
 + Crude tools are necessary to create items needed for crafting Tinkers' tools.
 + Move fast or you will probably die.
 

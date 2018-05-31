@@ -1,7 +1,7 @@
 ![Tinkers' Knife](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/tic_knife_lg.png)
 
 The Tinkers' knife is used for mid-game resource gathering. This has a much
-greater yeild than the [crude knife](https://github.com/wendall911/TinkerSurvival/wiki/Crude-Knife).
+greater yield than the [crude knife](https://github.com/wendall911/TinkerSurvival/wiki/Crude-Knife).
 
 As a crafting tool, the knife can be used to convert several items (see recipes
 below). This doesn't consume the knife, just causes some durability loss.
