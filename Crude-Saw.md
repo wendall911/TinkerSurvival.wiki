@@ -10,6 +10,10 @@ as early as possible.
 
 ![Crude Saw Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_crude_saw.png)
 
+**Crude Saw Blade (Needed to craft the crude saw)**
+
+![Crude Saw Blade Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_crude_saw_blade.png)
+
 ### Crude Saw Crafting Uses
 
 **Planks**
