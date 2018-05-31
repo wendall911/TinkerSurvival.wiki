@@ -12,9 +12,9 @@ shards. Just place above the item in your crafting grid.
 
 ### Crude Knife Crafting Uses
 
-** Flint Shards **
+**Flint Shards**
 ![Flint Shard Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_crude_knife_1.png)
 ![Flint Shard Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_crude_knife_2.png)
 
-** Sticks **
+**Sticks**
 ![Stick Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_crude_knife_3.png)
