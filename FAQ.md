@@ -1,6 +1,6 @@
 ### Forge Mod Questions
 
-**Q:** Any plans to bring this to <insert some ancient version of minecraft here>.
+**Q:** Any plans to bring this to {insert some ancient version of minecraft here}.
 
 **A:** No
 
