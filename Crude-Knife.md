@@ -4,7 +4,8 @@ The crude knife is used for very early game resource gathering. This is the
 only way to gather plant fiber used to craft other crucial items in the early game.
 
 As a crafting tool, the knife can be used to convert rock and flint into flint
-shards. Just place above the item in your crafting grid.
+shards. Just place above the item in your crafting grid. This doesn't consume
+the knife, just causes some durability loss. See more recipes below.
 
 ## Recipe
 
