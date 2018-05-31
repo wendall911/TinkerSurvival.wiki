@@ -7,9 +7,9 @@ As a crafting tool, the knife can be used to convert several items (see recipes
 below). This doesn't consume the knife, just causes some durability loss.
 Additionally, if you have Tinkers' Tool Leveling installed, the tool will also gain experience and the attribute Crafty!
 
-## Recipe
+## Tool Forge Recipe
 
-![Tinkers' Knife Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_tic_knife.png)
+![Tinkers' Knife Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/tool_forge_knife.png)
 
 ### Tinkers' Knife Crafting Uses
 
