@@ -44,3 +44,5 @@ bandages.
    + Plant fiber from grass. (Only if using a knife)
   + WorldGen
    + Add rock piles throughout the world.  + Flint shards from whacking flint on stone.
+
+# Specific features detailed in the side bar ----->
