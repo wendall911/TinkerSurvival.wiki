@@ -1,4 +1,4 @@
-![Crude Bandage](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/crude_bandage.png)
+![Crude Bandage](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/crude_bandage_lg.png)
 
 Crude bandages are an early game healing item that can be used to heal. Default
 settings give a little over 2 hearts healing.

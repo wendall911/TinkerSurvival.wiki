@@ -1,4 +1,4 @@
-![Bandage](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/bandage.png)
+![Bandage](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/bandage_lg.png)
 
 Bandages are a mid-game healing item that can be used to heal. Default settings give a little over 4 hearts healing.
 
