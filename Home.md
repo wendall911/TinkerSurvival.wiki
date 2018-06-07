@@ -34,15 +34,15 @@ bandages.
    + A correct tool must be used given the block type. Failure is an option.
      + Incorrect tool will make harvesting really slow.
    + All tools and weapons in non-whitelisted mods are rendered ineffective.
-   + Enderman Griefing Disabled. This allows for mob griefing to be enabled,
-     but removes that annoying crap.
-   + No sleeping, aka, bypassing night. Yeah, it's survival mode, not creative.
+   + Enderman Griefing Disabled. (Configurable)
+   + No sleeping, aka, bypassing night. Yeah, it's survival mode, not creative. (Configurable)
    + Planks and sticks are no longer craftable without a tool component. See Crude Saw/Saw.
  + Special Drops
    + Sticks from leaves. (Better drop rate when using a knife)
    + Rocks from rock piles. (No tool required)
    + Plant fiber from grass. (Only if using a knife)
+   + Flint shards from whacking flint on stone.
   + WorldGen
-   + Add rock piles throughout the world.  + Flint shards from whacking flint on stone.
+   + Add rock piles throughout the world. (Generation rate configurable)
 
 ## Specific features detailed in the side bar ----->
