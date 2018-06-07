@@ -42,7 +42,7 @@ bandages.
    + Rocks from rock piles. (No tool required)
    + Plant fiber from grass. (Only if using a knife)
    + Flint shards from whacking flint on stone.
-  + WorldGen
+ + WorldGen
    + Add rock piles throughout the world. (Generation rate configurable)
 
 ## Specific features detailed in the side bar ----->
