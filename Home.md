@@ -8,6 +8,8 @@ It is important to remember:
 
 + Vanilla and vanilla-like tools and weapons don't work. All tool progression
   is based around Tinkers' Construct tools and weapons.
++ If using Constucts' Armory vanilla and vanilla-like armors are disabled
+  entirely.
 + The only way to make wood planks is with a saw.
 + Crude tools are necessary to create items needed for crafting Tinkers' tools.
 + Move fast or you will probably die.
@@ -34,6 +36,9 @@ bandages.
    + A correct tool must be used given the block type. Failure is an option.
      + Incorrect tool will make harvesting really slow.
    + All tools and weapons in non-whitelisted mods are rendered ineffective.
+   + (Constructs' Armory only) All non-whitelisted armor mods and items are disabled.
+   + (Tough As Nails only) Reinforced armor recipe available for both heating and cooling.
+     + Armor is replaced with Constructs' Armory heating/cooling parts if available.
    + Enderman Griefing Disabled. (Configurable)
    + No sleeping, aka, bypassing night. Yeah, it's survival mode, not creative. (Configurable)
    + Planks and sticks are no longer craftable without a tool component. See Crude Saw/Saw.
