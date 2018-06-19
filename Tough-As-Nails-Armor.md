@@ -6,6 +6,7 @@ integration, please checkout the
 [Constructs' Armory](https://github.com/wendall911/TinkerSurvival/wiki/Constructs-Armory.md) page.
 
 **Reinforced Wool Armor**
+
 All wool armor pieces have a +1 temperature modifier, just like the TAN wool armor, only has the stats and durability of diamond armor.
 
 ![Reinforced Wool Helmet](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/reinforced_wool_helmet_lg.png)
@@ -14,6 +15,7 @@ All wool armor pieces have a +1 temperature modifier, just like the TAN wool arm
 ![Reinforced Wool Boots](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/reinforced_wool_boots_lg.png)
 
 **Reinforced Jelled Slime Armor**
+
 All Jelled Slime armor pieces have a -1 temperature modifier, just like the TAN jelled slime armor, only has the stats and durability of diamond armor.
 
 ![Reinforced Slime Helmet](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/reinforced_jelled_slime_helmet_lg.png)
