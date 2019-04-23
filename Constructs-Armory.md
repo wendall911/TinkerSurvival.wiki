@@ -11,7 +11,7 @@ If Tough As Nails is avalable, additional armor parts are available for crafting
 
 + Wool parts crafted with wool
   + Give armor attribute **Insulated**
-  + Has a +1 heating modifier to and armor piece. Doesn't stack. (Modifier amount configurable)
+  + Adds a +1 heating modifier to an armor piece. Not stackable. (Modifier amount configurable)
 + Jelled Slime parts crafted with jelled slime (from Tough As Nails)
   + Give armor attribute **Chilling**
-  + Has a -1 cool modifier to an armor piece. Doesn't stack. (Modifier amount configurable)
+  + Adds a -1 cooling modifier to an armor piece. Not stackable. (Modifier amount configurable)
