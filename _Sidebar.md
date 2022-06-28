@@ -16,9 +16,9 @@
 ![Bandages](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/resources/assets/tinkersurvival/textures/items/bandages.png) [Bandages](https://github.com/wendall911/TinkerSurvival/wiki/Bandages)  
 
 **Configuration**  
-![Client Configuration](https://github.com/wendall911/TinkerSurvival/wiki/tinkersurvival-client)  
-![Common Configuration](https://github.com/wendall911/TinkerSurvival/wiki/tinkersurvival-common)  
-![Server Configuration](https://github.com/wendall911/TinkerSurvival/wiki/tinkersurvival-server)  
+[Client Configuration](https://github.com/wendall911/TinkerSurvival/wiki/tinkersurvival-client)  
+[Common Configuration](https://github.com/wendall911/TinkerSurvival/wiki/tinkersurvival-common)  
+[Server Configuration](https://github.com/wendall911/TinkerSurvival/wiki/tinkersurvival-server)  
 
 **[Planned Features](https://github.com/wendall911/TinkerSurvival/wiki/Planned-Features)**  
 
