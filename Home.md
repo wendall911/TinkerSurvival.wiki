@@ -1,4 +1,4 @@
-![Tinker Survival Logo](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/resources/assets/tinkersurvival/textures/gui/logo.png)
+![Tinker Survival Logo](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/resources/assets/tinkersurvival/textures/gui/logo.png)
 
 ## Surviving Your First Night
 Sleep isn't an option with Zombies running rampant throughout the world. You
@@ -21,7 +21,7 @@ You may notice right away some small piles of rocks lying randomly on the
 ground throughout the world. Break these and gather, they are a valuable
 resource. And needed for crafting tools.
 
-Sticks are essenial for creating your first Crude Tools. These are the most basic handles.
+Sticks are essential for creating your first Crude Tools. These are the most basic handles.
 
 Punching leaves and will drop sticks. The drop rate is not great but it will
 allow you to get sticks. Once you craft a knife, you can use it to increase the drop rate.
