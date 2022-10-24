@@ -1,4 +1,4 @@
-![Crude Saw](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/crude_saw_lg.png)
+![Crude Saw](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/crude_saw_lg.png)
 
 The crude saw is a crafting tool, it can saw logs into planks, or planks into
 sticks. Just place above the item in your crafting grid. This doesn't consume
@@ -8,18 +8,18 @@ as early as possible.
 
 ## Recipe
 
-![Crude Saw Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_crude_saw.png)
+![Crude Saw Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/recipe_crude_saw.png)
 
 **Crude Saw Blade (Needed to craft the crude saw)**
 
-![Crude Saw Blade Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_crude_saw_blade.png)
+![Crude Saw Blade Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/recipe_crude_saw_blade.png)
 
 ### Crude Saw Crafting Uses
 
 **Planks**
 
-![Plank Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_crude_saw1.png)
+![Plank Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/recipe_crude_saw1.png)
 
 **Sticks**
 
-![Stick Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_crude_saw2.png)
+![Stick Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/recipe_crude_saw2.png)
