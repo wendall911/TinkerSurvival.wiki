@@ -1,13 +1,13 @@
-![Constructs' Armory Support!](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/conarm.png)
+![Constructs' Armory Support!](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/conarm.png)
 
 All vanilla and vanilla-like armor is disabled when using Constructs' Armory.
 This is configurable through mod or item whitelisting.
 
 **Tough As Nails Additions**
 
-If Tough As Nails is avalable, additional armor parts are available for crafting both heating and cooling armor.
+If Tough As Nails is available, additional armor parts are available for crafting both heating and cooling armor.
 
-![Constructs' Armory Support!](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/jelled_slime_wool_parts.png)
+![Constructs' Armory Support!](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/jelled_slime_wool_parts.png)
 
 + Wool parts crafted with wool
   + Give armor attribute **Insulated**
