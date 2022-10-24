@@ -1,7 +1,7 @@
-![Tinkers' Saw](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/tic_saw_lg.png)
+![Tinkers' Saw](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/tic_saw_lg.png)
 
 The Tinkers' saw is a critical tool. It is necessary for making planks at a
-reasonable rate. This has a much greater yeild than the
+reasonable rate. This has a much greater yield than the
 [crude saw](https://github.com/wendall911/TinkerSurvival/wiki/Crude-Saw).
 
 As a crafting tool, the saw can be used for making planks and sticks. This
@@ -11,14 +11,14 @@ and the attribute Crafty!
 
 ## Tool Forge Recipe
 
-![Tinkers' Saw Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/tool_forge_saw.png)
+![Tinkers' Saw Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/tool_forge_saw.png)
 
 ### Tinkers' Knife Crafting Uses
 
 **Planks**
 
-![Plank Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_tic_saw1.png)
+![Plank Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/recipe_tic_saw1.png)
 
 **Sticks**
 
-![Stick Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/master/files/img/recipe_tic_saw2.png)
+![Stick Recipe](https://raw.githubusercontent.com/wendall911/TinkerSurvival/1.12.2/files/img/recipe_tic_saw2.png)
